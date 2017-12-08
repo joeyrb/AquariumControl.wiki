@@ -15,7 +15,7 @@ Below is an outline of what this page is planned to contain (for
 * Aspects to consider 
 * Common misconceptions ("fish grow to the size of the tank")
 
-# Common Problem(s)
+# Common Problems
 * Survey results so far
 * Algae, light cycle, beginner setup, water testing, "nanny" mode
 * No centralized place for researching aquarium inhabitant requirements
@@ -24,7 +24,7 @@ Below is an outline of what this page is planned to contain (for
 * checking compatibility with your tank or the tank you have in mind
 * tracking changes in water quality
 * expensive products currently on the market (timers, not actually automated)
-
+* Inspiration to create this project (include pics from aftermath of shitty auto-feeder)
 # Solution
 * User stories
 * Broken down by: feature or solution to problem?
