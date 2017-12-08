@@ -1,10 +1,12 @@
-Welcome to the AquariumControl wiki!
+**Welcome to the AquariumControl wiki!**
+
+_Don't forget to check the sidebar on the right (under Pages) to get set up._
 
 >So far, the only thing here is how to get your machine set up...
 >More coming soon as features are added and the project grows!
 
 
-Below is an outline of what this page is planned to contain (for 
+Below is an outline of what this page is planned to contain (for now)
 
 # Project Description
 * introduction to the goal of the project
