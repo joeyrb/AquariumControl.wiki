@@ -1,8 +1,8 @@
 **Useful Links:**
 <hr></hr>
 
-[_Link 1_](https://google.com)
+[Raspberry Pi Home](https://www.raspberrypi.org/)
 
-[**Link 2**](https://google.com)
+[Ubuntu Download](https://www.ubuntu.com/download)
 
-[Link 3](https://google.com)
+[Google.com](https://google.com)
