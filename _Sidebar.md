@@ -47,6 +47,8 @@
 
 [API](https://ropensci.github.io/fishbaseapidocs/)
 
+[API Documentation](https://fishbaseapi.readme.io/v1.0/docs)
+
 [Downloads](http://www.fishbase.org/Download/index.htm)
 
 [Help & Hints](http://www.fishbase.org/Hints.php)
