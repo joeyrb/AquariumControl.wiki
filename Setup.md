@@ -96,3 +96,7 @@ The default installer for nodejs is slow. This command will upgrade the installe
 `$ sudo npm install -g npm`
 
 This command may seem like it isn't working initially, but give it a little time to work.
+
+**UPDATE**
+
+Seems like there are some troubles with this method when using npm to install modules. The solution used for this project can be found [here](http://eddielee.me/running-node-js-on-a-raspberry-pi-zero/);
