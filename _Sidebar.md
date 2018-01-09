@@ -1,6 +1,8 @@
 ## **Useful Links:**
 [**Project GitPage**](https://joeyrb.github.io/AquariumControl/)
 
+[**List of freshwater aquarium fish**](https://en.wikipedia.org/wiki/List_of_freshwater_aquarium_fish_species)
+
 [Raspberry Pi Home](https://www.raspberrypi.org/)
 
 [Aquarium Bible](https://www.dk.com/us/9780756668389-encyclopedia-of-aquarium--pond-fish/)
