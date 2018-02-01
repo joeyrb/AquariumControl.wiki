@@ -48,7 +48,7 @@ AmmoNyte features live video streaming. This tutorial shows how to set up a web 
 
 1. As always, update and upgrade.
 
-```
+```bash
 ~$ sudo apt-get update && sudo apt-get upgrade
 ```
 
@@ -56,26 +56,26 @@ AmmoNyte features live video streaming. This tutorial shows how to set up a web 
 
    * Remove conflicting libraries...
 
-```
+```bash
 ~$ sudo apt-get remove libavcodec-extra-56 libavformat56 libavresample2 libavutil54
 ```
 
    * Download and install necessary packages
 
-```
+```bash
 ~$ wget https://github.com/ccrisan/motioneye/wiki/precompiled/ffmpeg_3.1.1-1_armhf.deb
 ~$ sudo dpkg -i ffmpeg_3.1.1-1_armhf.deb
 ```
 
    * Install install software used by Motion
 
-```
+```bash
 ~$ sudo apt-get install curl libssl-dev libcurl4-openssl-dev libjpeg-dev libx264-142 libavcodec56 libavformat56 libmysqlclient18 libswscale3 libpq5
 ```
 
    * Download and install Motion
 
-```
+```bash
 ~$ wget https://github.com/Motion-Project/motion/releases/download/release-4.0.1/pi_jessie_motion_4.0.1-1_armhf.deb
 ~$ sudo dpkg -i pi_jessie_motion_4.0.1-1_armhf.deb
 ```
@@ -84,25 +84,25 @@ AmmoNyte features live video streaming. This tutorial shows how to set up a web 
 
    * Open the Motion configuration file to make some edits
 
-```
+```bash
 ~$ sudo nano /etc/motion/motion.conf
 ```
 
    * Find the following lines within the configuration file and make these changes...
-```
+```bash
 daemon 
 stream_localhost 
 ```
    * **NOTE:** change these lines to **off** if you're having issues with freezing while streaming:
 
-```
+```bash
 output_pictures off
 ffmpeg_output_movies off
 ```
 
    * (Optional) Continue editing the following lines within the same configuration file. Text within \< brackets \> are for description and should NOT be included in the changes.
 
-```
+```bash
 stream_maxrate 100  < allows real-time streaming, requires more bandwidth & resources >
 framerate 100       < 100 frames per second capture rate >
 width 640           < KEEP TRACK OF THIS. sets the output video width and is used for displaying on the web pages >
@@ -111,33 +111,33 @@ height 480          < see width above... >
 
    * Configure daemon to enable Motion at startup
 
-```
+```bash
 ~$ sudo nano /etc/default/motion
 ```
 
    * Within this file, find and change the following line to this:
 
-```
+```bash
 start_motion_daemon=yes
 ```
 
    * Save and exit
    * These commands will start and stop the service for Motion to use the webcam to stream.
 
-```
+```bash
 ~$ sudo service motion start
 ~$ sudo service motion stop
 ```
 
    * **NOTE:** if you're having some issues loading the stream on the web page, restarting Motion _usually_ helps:
 
-```
+```bash
 ~$ sudo service motion restart
 ```
 
    * Check that Motion is working by using your local IP address. Replace `[your_ip_address]` with what yours is. An example usually looks like this:`192.168.1.13:8081`. Enter this into your internet browser to see if you are able to view the stream:
 
-```
+```bash
 [your_ip_address]:8081
 ```
 
