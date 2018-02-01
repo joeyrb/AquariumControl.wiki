@@ -42,7 +42,7 @@ TODO: links, part list, steps
 One of the project's most simple features is the ability to sense temperature with a waterproof temp probe. See the list of parts 
 
 # 7. Video Streaming<a name="video_streaming"></a>
-TODO: links, part list, steps
+The original tutorial can be found [here](https://pimylifeup.com/raspberry-pi-webcam-server/) written by Gus from PiMyLifeUp
 
 # 8. Analog Servo Motor<a name="servo_motor"></a>
 TODO: links, part list, steps
