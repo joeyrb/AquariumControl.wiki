@@ -100,13 +100,13 @@ output_pictures off
 ffmpeg_output_movies off
 ```
 
-   * (Optional) Continue editing the following lines within the same configuration file. Text within \< brackets \> are for description and should NOT be included in the changes.
+   * (Optional) Continue editing the following lines within the same configuration file. The **# hash marks** are for description and should NOT be included in the changes.
 
 ```bash
-stream_maxrate 100  < allows real-time streaming, requires more bandwidth & resources >
-framerate 100       < 100 frames per second capture rate >
-width 640           < KEEP TRACK OF THIS. sets the output video width and is used for displaying on the web pages >
-height 480          < see width above... >
+stream_maxrate 100  # allows real-time streaming, requires more bandwidth & resources
+framerate 100       # 100 frames per second capture rate
+width 640           # KEEP TRACK OF THIS. sets the output video width and is used for displaying on the web pages
+height 480          # see width above...
 ```
 
    * Configure daemon to enable Motion at startup
