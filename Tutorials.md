@@ -42,7 +42,11 @@ TODO: links, part list, steps
 One of the project's most simple features is the ability to sense temperature with a waterproof temp probe. See the list of parts 
 
 # 7. Video Streaming<a name="video_streaming"></a>
-The original tutorial can be found [here](https://pimylifeup.com/raspberry-pi-webcam-server/) written by Gus from PiMyLifeUp
+The original tutorial can be found [here](https://pimylifeup.com/raspberry-pi-webcam-server/) written by Gus from PiMyLifeUp.
+
+AmmoNyte features live video streaming. This tutorial shows how to set up a web cam using Motion to stream the camera to a web page.
+
+1. 
 
 # 8. Analog Servo Motor<a name="servo_motor"></a>
 TODO: links, part list, steps
