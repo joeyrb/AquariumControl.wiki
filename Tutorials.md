@@ -44,9 +44,102 @@ One of the project's most simple features is the ability to sense temperature wi
 # 7. Video Streaming<a name="video_streaming"></a>
 The original tutorial can be found [here](https://pimylifeup.com/raspberry-pi-webcam-server/) written by Gus from PiMyLifeUp.
 
-AmmoNyte features live video streaming. This tutorial shows how to set up a web cam using Motion to stream the camera to a web page.
+AmmoNyte features live video streaming. This tutorial shows how to set up a web cam using Motion to stream the camera to a web page. This tutorial uses the directions for setting up a USB camera for streaming. To set up the camera made for Raspberry Pi, see the original tutorial at PiMyLifeUp (linked above).
 
-1. 
+1. As always, update and upgrade.
+
+```
+~$ sudo apt-get update && sudo apt-get upgrade
+```
+
+2. Configure Raspbian (Jessie) packages to not interfere with the Motion installation
+
+   * Remove conflicting libraries...
+
+```
+~$ sudo apt-get remove libavcodec-extra-56 libavformat56 libavresample2 libavutil54
+```
+
+   * Download and install necessary packages
+
+```
+~$ wget https://github.com/ccrisan/motioneye/wiki/precompiled/ffmpeg_3.1.1-1_armhf.deb
+~$ sudo dpkg -i ffmpeg_3.1.1-1_armhf.deb
+```
+
+   * Install install software used by Motion
+
+```
+~$ sudo apt-get install curl libssl-dev libcurl4-openssl-dev libjpeg-dev libx264-142 libavcodec56 libavformat56 libmysqlclient18 libswscale3 libpq5
+```
+
+   * Download and install Motion
+
+```
+~$ wget https://github.com/Motion-Project/motion/releases/download/release-4.0.1/pi_jessie_motion_4.0.1-1_armhf.deb
+~$ sudo dpkg -i pi_jessie_motion_4.0.1-1_armhf.deb
+```
+
+3. Configure Motion
+
+   * Open the Motion configuration file to make some edits
+
+```
+~$ sudo nano /etc/motion/motion.conf
+```
+
+   * Find the following lines within the configuration file and make these changes...
+```
+daemon 
+stream_localhost 
+```
+   * **NOTE:** change these lines to **off** if you're having issues with freezing while streaming:
+
+```
+output_pictures off
+ffmpeg_output_movies off
+```
+
+   * (Optional) Continue editing the following lines within the same configuration file. Text within \< brackets \> are for description and should NOT be included in the changes.
+
+```
+stream_maxrate 100  < allows real-time streaming, requires more bandwidth & resources >
+framerate 100       < 100 frames per second capture rate >
+width 640           < KEEP TRACK OF THIS. sets the output video width and is used for displaying on the web pages >
+height 480          < see width above... >
+```
+
+   * Configure daemon to enable Motion at startup
+
+```
+~$ sudo nano /etc/default/motion
+```
+
+   * Within this file, find and change the following line to this:
+
+```
+start_motion_daemon=yes
+```
+
+   * Save and exit
+   * These commands will start and stop the service for Motion to use the webcam to stream.
+
+```
+~$ sudo service motion start
+~$ sudo service motion stop
+```
+
+   * **NOTE:** if you're having some issues loading the stream on the web page, restarting Motion _usually_ helps:
+
+```
+~$ sudo service motion restart
+```
+
+   * Check that Motion is working by using your local IP address. Replace `[your_ip_address]` with what yours is. An example usually looks like this:`192.168.1.13:8081`. Enter this into your internet browser to see if you are able to view the stream:
+
+```
+[your_ip_address]:8081
+```
 
 # 8. Analog Servo Motor<a name="servo_motor"></a>
 TODO: links, part list, steps
