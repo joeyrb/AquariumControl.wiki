@@ -141,5 +141,15 @@ start_motion_daemon=yes
 [your_ip_address]:8081
 ```
 
+4. If you're able to view the live stream within your browser, YOU'RE DONE! 
+
+If you're having problems:
+
+   * double check that your values within `/etc/motion/motion.conf` match those listed in section _3. Configure Motion_
+   * use `~$ lsusb` to see if your web cam is listed/plugged in/recognized by the OS
+   * use `~$ sudo service motion restart` to restart Motion. 
+
+If none of these work try reading through the original tutorial at PiMyLifeUp for extra information or reading through the comments at the bottom that page to see if anyone else is having the same issue as you.
+
 # 8. Analog Servo Motor<a name="servo_motor"></a>
 TODO: links, part list, steps
