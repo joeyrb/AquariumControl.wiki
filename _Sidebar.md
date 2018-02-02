@@ -1,5 +1,5 @@
 ## **Useful Links:**
-[**Project GitPage**](https://joeyrb.github.io/AquariumControl/)
+[**Project GitPage**](http://ammonyte.ddns.net)
 
 [**List of freshwater aquarium fish**](https://en.wikipedia.org/wiki/List_of_freshwater_aquarium_fish_species)
 
