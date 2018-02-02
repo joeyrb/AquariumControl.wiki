@@ -93,7 +93,7 @@ AmmoNyte features live video streaming. This tutorial shows how to set up a web 
 daemon 
 stream_localhost 
 ```
-   * **NOTE:** change these lines to **off** if you're having issues with freezing while streaming:
+> **NOTE:** change these lines to **off** if you're having issues with freezing while streaming:
 
 ```bash
 output_pictures off
@@ -129,7 +129,7 @@ start_motion_daemon=yes
 ~$ sudo service motion stop
 ```
 
-   * **NOTE:** if you're having some issues loading the stream on the web page, restarting Motion _usually_ helps:
+> **NOTE:** if you're having some issues loading the stream on the web page, restarting Motion _usually_ helps:
 
 ```bash
 ~$ sudo service motion restart
