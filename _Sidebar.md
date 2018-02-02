@@ -13,10 +13,25 @@
 [FishBase Home](http://www.fishbase.org/home.htm)
 <hr></hr>
 
-## **Lists**
-[**List of freshwater aquarium fish**](https://en.wikipedia.org/wiki/List_of_freshwater_aquarium_fish_species)
-<hr></hr>
+## **Species Lists**
+[**The Aquarium Wiki Encyclopaedia List Of Freshwater aquarium fish**](http://www.theaquariumwiki.com/wiki/Category:Fish_(Freshwater))
 
+[List of freshwater aquarium fish species](https://en.wikipedia.org/wiki/List_of_freshwater_aquarium_fish_species)
+
+[List of freshwater aquarium amphibian species](https://en.wikipedia.org/wiki/List_of_freshwater_aquarium_amphibian_species)
+
+[List of freshwater aquarium plant species](https://en.wikipedia.org/wiki/List_of_freshwater_aquarium_plant_species)
+
+[List of freshwater aquarium invertebrate species](https://en.wikipedia.org/wiki/List_of_freshwater_aquarium_invertebrate_species)
+
+[List of brackish aquarium fish species](https://en.wikipedia.org/wiki/List_of_brackish_aquarium_fish_species)
+
+[List of marine aquarium fish species](https://en.wikipedia.org/wiki/List_of_marine_aquarium_fish_species)
+
+[List of marine aquarium invertebrate species](https://en.wikipedia.org/wiki/List_of_marine_aquarium_invertebrate_species)
+
+[List of common fish names](https://en.wikipedia.org/wiki/List_of_common_fish_names)
+<hr></hr>
 ## **Databases**
 [**GBIF API** *](https://www.gbif.org/developer/summary)
 
