@@ -1,7 +1,6 @@
 ## **Useful Links:**
 [**Project GitPage**](http://ammonyte.ddns.net)
-
-[**List of freshwater aquarium fish**](https://en.wikipedia.org/wiki/List_of_freshwater_aquarium_fish_species)
+<hr></hr>
 
 [Raspberry Pi Home](https://www.raspberrypi.org/)
 
@@ -12,6 +11,10 @@
 [Freshwater Information Platform (EU)](http://www.freshwaterplatform.eu/)
 
 [FishBase Home](http://www.fishbase.org/home.htm)
+<hr></hr>
+
+## **Lists**
+[**List of freshwater aquarium fish**](https://en.wikipedia.org/wiki/List_of_freshwater_aquarium_fish_species)
 <hr></hr>
 
 ## **Databases**
