@@ -67,7 +67,7 @@ AmmoNyte features live video streaming. This tutorial shows how to set up a web 
 ~$ sudo dpkg -i ffmpeg_3.1.1-1_armhf.deb
 ```
 
-   * Install install software used by Motion
+   * Install the software used by Motion
 
 ```bash
 ~$ sudo apt-get install curl libssl-dev libcurl4-openssl-dev libjpeg-dev libx264-142 libavcodec56 libavformat56 libmysqlclient18 libswscale3 libpq5
@@ -90,8 +90,8 @@ AmmoNyte features live video streaming. This tutorial shows how to set up a web 
 
    * Find the following lines within the configuration file and make these changes...
 ```bash
-daemon 
-stream_localhost 
+daemon on
+stream_localhost off
 ```
 > **NOTE:** change these lines to **off** if you're having issues with freezing while streaming:
 
