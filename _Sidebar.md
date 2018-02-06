@@ -74,7 +74,7 @@
 
 [Help & Hints](http://www.fishbase.org/Hints.php)
 
-[Relate Websites](http://www.fishbase.org/rellinks.php)
+[Related Websites](http://www.fishbase.org/rellinks.php)
 
 <hr></hr>
 
