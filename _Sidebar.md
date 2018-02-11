@@ -1,4 +1,4 @@
-## **Useful Links:**
+## **USEFUL LINKS:**
 [**Project GitPage**](http://ammonyte.ddns.net)
 <hr></hr>
 
@@ -13,7 +13,7 @@
 [FishBase Home](http://www.fishbase.org/home.htm)
 <hr></hr>
 
-## **Species Lists**
+## **SPECIES LISTS**
 [**The Aquarium Wiki Encyclopaedia List Of Freshwater aquarium fish**](http://www.theaquariumwiki.com/wiki/Category:Fish_(Freshwater))
 
 [List of freshwater aquarium fish species](https://en.wikipedia.org/wiki/List_of_freshwater_aquarium_fish_species)
@@ -33,7 +33,7 @@
 [List of common fish names](https://en.wikipedia.org/wiki/List_of_common_fish_names)
 <hr></hr>
 
-## **Databases**
+## **DATABASES**
 [**GBIF API** *](https://www.gbif.org/developer/summary)
 
 [USGS BISON API](https://bison.usgs.gov/#api)
@@ -61,7 +61,11 @@
 [Wikipedia](https://www.mediawiki.org/wiki/API:Main_page)
 <hr></hr>
 
-## FishBase
+## **IMAGE COLLECTIONS**
+[Biodiversity Heritage Library](https://www.biodiversitylibrary.org/)
+<hr></hr>
+
+## **FISHBASE**
 [Homepage](http://www.fishbase.org/home.htm)
 
 [Database Search](http://www.fishbase.org/)
@@ -78,10 +82,10 @@
 
 <hr></hr>
 
-## **Downloads**
+## **DOWNLOADS**
 [Ubuntu Download](https://www.ubuntu.com/download)
 
 <hr></hr>
 
-## **Source Code**
+## **SOURCE CODE**
 [FishBase API Source Code](https://ropensci.github.io/fishbaseapidocs/)
