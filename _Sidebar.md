@@ -62,7 +62,13 @@
 <hr></hr>
 
 ## **IMAGE COLLECTIONS**
-[Biodiversity Heritage Library](https://www.biodiversitylibrary.org/)
+[Biodiversity Heritage Library (BHL)](https://www.biodiversitylibrary.org/)
+
+[BHL Flikr Account](https://www.flickr.com/photos/biodivlibrary/sets/)
+
+[The Royal Society's Image Archive](https://pictures.royalsociety.org/home)
+
+[AmmoNyte's Pinterest](https://www.pinterest.com/ammonytesystems/pins/)
 <hr></hr>
 
 ## **FISHBASE**
