@@ -1,5 +1,5 @@
 ## **USEFUL LINKS:**
-[**Project GitPage**](http://ammonyte.ddns.net)
+[**Project Web Site**](http://ammonyte.ddns.net)
 
 [Raspberry Pi Camera Module Doc](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md)
 <hr></hr>
