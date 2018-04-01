@@ -1,6 +1,10 @@
 ## **USEFUL LINKS:**
 [**Project Web Site**](http://ammonyte.ddns.net)
 
+[Vue.JS](https://vuejs.org/)
+
+[Vuetify](https://vuetifyjs.com/en/getting-started/quick-start)
+
 [Raspberry Pi Camera Module Doc](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md)
 <hr></hr>
 
