@@ -1,7 +1,7 @@
 ## **USEFUL LINKS:**
 [**Project Web Site**](http://ammonyte.ddns.net)
 
-[Vue.JS](https://vuejs.org/)
+[Vue.js](https://vuejs.org/)
 
 [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start)
 
