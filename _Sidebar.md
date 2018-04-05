@@ -5,6 +5,8 @@
 
 [Vuetify](https://vuetifyjs.com/en/getting-started/quick-start)
 
+[Material Design Icons](https://materialdesignicons.com/)
+
 [Raspberry Pi Camera Module Doc](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md)
 <hr></hr>
 
