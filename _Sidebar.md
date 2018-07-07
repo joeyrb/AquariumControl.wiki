@@ -67,6 +67,8 @@
 [AquaMaps](http://aquamaps.org/main/home.php)
 
 [Wikipedia](https://www.mediawiki.org/wiki/API:Main_page)
+
+[Naturgucker (Germany)](http://n.enjoynature.net/13/natur_13.dll/EXEC)
 <hr></hr>
 
 ## **IMAGE COLLECTIONS**
