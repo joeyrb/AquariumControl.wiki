@@ -8,6 +8,8 @@
 [Material Design Icons](https://materialdesignicons.com/)
 
 [Raspberry Pi Camera Module Doc](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md)
+
+[**Global Names Architecture**](http://globalnames.org/)
 <hr></hr>
 
 [Raspberry Pi Home](https://www.raspberrypi.org/)
